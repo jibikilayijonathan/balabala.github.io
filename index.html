@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- ============================================================
+       TITRE DU SITE — modifiez ici le nom de votre association
+       ============================================================ -->
+  <title>Afro Fest Balabala</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@400;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Votre feuille de styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ================================================================
+       NAVBAR
+       ================================================================ -->
+  <nav id="navbar">
+    <!-- ============================================================
+         LOGO — modifiez le nom de votre association ici
+         ============================================================ -->
+    <a href="#" class="nav-logo" onclick="showPage('home'); return false;">
+      <span class="logo-main">Balabala</span>
+      <span class="logo-sub">Afro Fest</span>
+    </a>
+
+    <ul class="nav-links">
+      <li><a href="#" class="active" data-page="home"    onclick="showPage('home',    this); return false;">Accueil</a></li>
+      <li><a href="#"               data-page="contact"  onclick="showPage('contact', this); return false;">Contact</a></li>
+      <li><a href="#"               data-page="about"    onclick="showPage('about',   this); return false;">À propos</a></li>
+    </ul>
+
+    <button class="hamburger" id="hamburger" aria-label="Ouvrir le menu" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- Mobile Navigation Overlay -->
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('home');    toggleMenu(); return false;">Accueil</a>
+    <a href="#" onclick="showPage('contact'); toggleMenu(); return false;">Contact</a>
+    <a href="#" onclick="showPage('about');   toggleMenu(); return false;">À propos</a>
+  </div>
+
+
+  <!-- ================================================================
+       PAGE : ACCUEIL
+       ================================================================ -->
+  <div id="home" class="page active">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-text">
+        <!-- ============================================================
+             HERO — modifiez l'accroche et la description
+             ============================================================ -->
+        <div class="hero-eyebrow">Kinshasa · Edition 2026</div>
+        <h1>La rue crée,<br>la culture <em>élève.</em></h1>
+        <p class="hero-desc">
+          <!-- ──► Remplacez ce texte par votre propre présentation ◄── -->
+          Afro Fest Balabala est une plateforme culturelle née à Kinshasa, pensée pour valoriser la créativité urbaine et transformer l'énergie de la rue en opportunités concrètes pour la jeunesse.
+        </p>
+        <div class="hero-cta">
+          <button class="btn btn-primary" onclick="showPage('contact')">
+            <i class="fa-solid fa-paper-plane"></i> Nous contacter
+          </button>
+          <button class="btn btn-outline" onclick="showPage('about')">
+            En savoir plus
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-badge">Edition 2026</div>
+        <div class="hero-img-wrap">
+          <!-- ============================================================
+               HERO IMAGE — remplacez "hero-placeholder.jpg"
+               Taille recommandée : 600×800 px
+               ============================================================ -->
+          <img src="hero.webp" alt="Afro Fest Balabala" onerror="this.style.display='none'">
+          <div class="img-placeholder">
+            <i class="fa-solid fa-image"></i>
+            <span>Remplacez par<br>hero-placeholder.jpg</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip">
+      <div class="stats-inner">
+        <!-- ──► Remplacez ces chiffres par les vôtres ◄── -->
+        <div class="stat-item">
+          <div class="stat-num">+2 600</div>
+          <div class="stat-label">Participants</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">2e</div>
+          <div class="stat-label">Édition</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">100</div>
+          <div class="stat-label">Jeunes formés</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num">12+</div>
+          <div class="stat-label">Artistes</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ACTIVITIES GRID -->
+    <section class="activities-section">
+      <div class="section-header">
+        <div>
+          <div class="section-tag">Nos activités</div>
+          <h2 class="section-title">Ce que nous <span>programmons</span></h2>
+        </div>
+      </div>
+
+      <div class="activities-grid">
+
+        <!-- ============================================================
+             ACTIVITÉ 1 — remplacez "activite1.jpg", le tag, le titre et la description
+             Taille d'image recommandée : 600×450 px
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activite1.png" alt="Concert Afro" onerror="this.style.display='none'">
+            <span class="card-tag">Concert</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+              
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Concert Afro-Urbain</h3>
+            <p class="card-desc">Une nuit de musique afrobeat, rumba et urban sounds avec les artistes locaux et régionaux les plus en vue.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ACTIVITÉ 2 — remplacez "activite2.jpg"
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activite2.png" alt="Balabala Academy" onerror="this.style.display='none'">
+            <span class="card-tag">Formation</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+              
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Balabala Academy</h3>
+            <p class="card-desc">Programme de formation pratique (couture, mécanique, informatique…) destiné aux jeunes issus de la rue.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ACTIVITÉ 3 — remplacez "activite3.jpg"
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activite3.webp" alt="Battle de danse" onerror="this.style.display='none'">
+            <span class="card-tag">Battle</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+             
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Battle de Danse</h3>
+            <p class="card-desc">Compétition ouverte de danse urbaine — hip-hop, ndombolo, afrohouse — pour révéler les talents des quartiers.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ACTIVITÉ 4 — remplacez "activite4.jpg"
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activit4.png" alt="Expo Art" onerror="this.style.display='none'">
+            <span class="card-tag">Expo</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+              
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Exposition Art Urbain</h3>
+            <p class="card-desc">Galerie en plein air mettant en lumière la peinture, la photographie et les installations des artistes de Kinshasa.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ACTIVITÉ 5 — remplacez "activite5.jpg"
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activite5.png" alt="Forum jeunesse" onerror="this.style.display='none'">
+            <span class="card-tag">Forum</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+              
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Forum Jeunesse &amp; Entrepreneuriat</h3>
+            <p class="card-desc">Conférences et panels autour de l'entrepreneuriat culturel, du mentorat et des opportunités pour la jeunesse urbaine.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ACTIVITÉ 6 — remplacez "activite6.jpg"
+             ============================================================ -->
+        <article class="activity-card">
+          <div class="card-img">
+            <img src="activite6.jpeg" alt="Marché créatif" onerror="this.style.display='none'">
+            <span class="card-tag">Marché</span>
+            <div class="img-placeholder" style="position:absolute;inset:0;background:transparent">
+             
+            </div>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Marché Créatif</h3>
+            <p class="card-desc">Espace de vente pour les artisans, créateurs de mode, food trucks et producteurs locaux.</p>
+          </div>
+        </article>
+
+        <!-- ============================================================
+             ► AJOUTEZ VOS ACTIVITÉS en copiant un bloc <article> ci-dessus
+             ============================================================ -->
+
+      </div>
+    </section>
+
+  </div><!-- /page home -->
+
+
+  <!-- ================================================================
+       PAGE : CONTACT
+       ================================================================ -->
+  <div id="contact" class="page">
+    <div class="contact-wrap">
+
+      <div class="contact-info">
+        <div class="section-tag">Nous écrire</div>
+        <h2 class="section-title">Prenons <span style="color:var(--yellow)">contact</span></h2>
+        <!-- ──► Remplacez le texte, l'adresse, l'email et le handle ◄── -->
+        <p>Une question, une proposition de partenariat, une envie de rejoindre l'aventure Balabala ? Écrivez-nous, nous vous répondons sous 48 h.</p>
+
+        <div class="contact-detail">
+          <div class="icon-wrap"><i class="fa-solid fa-location-dot"></i></div>
+          <span>ASK Macampagne, Avenue de la Paix, Kinshasa</span>
+        </div>
+        <div class="contact-detail">
+          <div class="icon-wrap"><i class="fa-solid fa-envelope"></i></div>
+          <span>contact@afrofestbalabala.com</span>
+        </div>
+        <div class="contact-detail">
+          <div class="icon-wrap"><i class="fa-brands fa-tiktok"></i></div>
+          <span>@afrofestbalabala</span>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <form class="contact-form" id="contactForm" novalidate>
+
+        <div id="form-success">
+          <i class="fa-solid fa-circle-check"></i>
+          <span>Message envoyé ! (démonstration — aucun email n'est réellement transmis.)</span>
+        </div>
+
+        <div class="form-group" id="fg-name">
+          <label for="inp-name">Nom complet</label>
+          <input type="text" id="inp-name" placeholder="Jean Dupont" autocomplete="name">
+          <span class="field-error">Merci d'indiquer votre nom.</span>
+        </div>
+
+        <div class="form-group" id="fg-email">
+          <label for="inp-email">Adresse email</label>
+          <input type="email" id="inp-email" placeholder="vous@exemple.com" autocomplete="email">
+          <span class="field-error">Veuillez saisir une adresse email valide.</span>
+        </div>
+
+        <div class="form-group" id="fg-message">
+          <label for="inp-message">Message</label>
+          <textarea id="inp-message" placeholder="Votre message…"></textarea>
+          <span class="field-error">Le message ne peut pas être vide.</span>
+        </div>
+
+        <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+          <i class="fa-solid fa-paper-plane"></i> Envoyer le message
+        </button>
+
+        <!-- ============================================================
+             INTÉGRATION FORMSPREE (vrai envoi — optionnel)
+             Voir les instructions dans script.js
+             ============================================================ -->
+
+      </form>
+    </div>
+  </div><!-- /page contact -->
+
+
+  <!-- ================================================================
+       PAGE : À PROPOS
+       ================================================================ -->
+  <div id="about" class="page">
+    <div class="about-wrap">
+
+      <div class="about-hero">
+        <div class="about-img-wrap">
+          <!-- ============================================================
+               À PROPOS IMAGE — remplacez "about-placeholder.jpg"
+               Taille recommandée : 480×600 px
+               ============================================================ -->
+          <img src="apropos.png" alt="Notre association" onerror="this.style.display='none'">
+          <div class="img-placeholder">
+            <i class="fa-solid fa-image"></i>
+            <span>Remplacez par<br>about-placeholder.jpg</span>
+          </div>
+          <div class="about-img-deco">Depuis 2024</div>
+        </div>
+
+        <div class="about-text">
+          <div class="section-tag">Notre histoire</div>
+          <!-- ──► Remplacez le titre et les paragraphes ◄── -->
+          <h2 class="section-title">Un mouvement <span style="color:var(--yellow)">culturel</span> et social</h2>
+          <p><strong>Afro Fest Balabala</strong> est né d'un constat simple : la jeunesse urbaine de Kinshasa regorge de talents, mais manque d'espaces structurés pour les exprimer et les valoriser.</p>
+          <p>Fondée en 2024, notre association combine culture, divertissement et impact social pour transformer l'énergie de la rue en opportunités concrètes. Nous croyons que <strong>la rue crée, la culture élève.</strong></p>
+          <p>À travers le festival et la Balabala Academy, nous œuvrons chaque année pour révéler des talents, former des jeunes et bâtir des ponts entre les quartiers et le reste du monde.</p>
+        </div>
+      </div>
+
+      <!-- VALEURS -->
+      <div class="section-tag">Nos valeurs</div>
+      <h2 class="section-title" style="margin-bottom:2.5rem">Ce qui nous <span style="color:var(--yellow)">anime</span></h2>
+
+      <div class="values-grid">
+        <div class="values-intro">
+          <!-- ──► Remplacez par votre phrase de mission ◄── -->
+          <p style="font-size:1.05rem;color:rgba(240,235,224,.65);max-width:620px;line-height:1.85">Notre mission est de faire de Balabala un rendez-vous culturel annuel majeur, une référence africaine du festival à impact social, et un modèle reproductible dans d'autres villes du continent.</p>
+        </div>
+        <!-- ──► Modifiez les cartes de valeurs selon vos besoins ◄── -->
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-music"></i></div>
+          <div class="value-title">Musique</div>
+          <div class="value-desc">Célébrer les sonorités africaines et urbaines dans toute leur diversité et leur puissance créatrice.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
+          <div class="value-title">Créativité</div>
+          <div class="value-desc">Offrir un espace d'expression libre aux artistes et artisans qui font vivre la culture populaire.</div>
+        </div>
+        <div class="value-card">
+          <div class="value-icon"><i class="fa-solid fa-handshake-angle"></i></div>
+          <div class="value-title">Solidarité</div>
+          <div class="value-desc">Réinvestir une partie des recettes du festival dans la formation et l'insertion professionnelle des jeunes.</div>
+        </div>
+      </div>
+
+      <!-- ÉQUIPE -->
+      <div class="team-section">
+        <div class="section-tag">L'équipe</div>
+        <h2 class="section-title">Ceux qui <span style="color:var(--yellow)">font</span> Balabala</h2>
+
+        <div class="team-grid">
+          <!-- ============================================================
+               MEMBRES DE L'ÉQUIPE
+               → Remplacez "team1.jpg"… par vos propres photos
+               → Modifiez les noms et les rôles
+               → Copiez / supprimez des blocs .team-card selon vos besoins
+               ============================================================ -->
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team1.png" alt="Membre 1" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">Emmanuel Nzaya</div>
+            <div class="team-role">Coordonnateur</div>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team2.png" alt="Membre 2" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">Emmanuel amaboss</div>
+            <div class="team-role">Directeur Artistique</div>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team3.png" alt="Membre 3" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">Jean filet Utsha masudi</div>
+            <div class="team-role">Production</div>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team6.png" alt="Membre "" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">James Mongolo</div>
+            <div class="team-role">Communication</div>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team4.png" alt="Membre 4" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">Manu Jibikilay</div>
+            <div class="team-role">Partenariats</div>
+          </div>
+          <div class="team-card">
+            <div class="team-avatar">
+              <img src="team5.png" alt="Membre 4" onerror="this.style.display='none'">
+              
+            </div>
+            <div class="team-name">Joseph ntamwira</div>
+            <div class="team-role">Recrutement et gestion des bénévoles</div>
+          </div>
+          <!-- ──► Ajoutez d'autres membres en copiant un bloc .team-card ◄── -->
+        </div>
+      </div>
+
+    </div>
+  </div><!-- /page about -->
+
+
+  <!-- ================================================================
+       FOOTER
+       ================================================================ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <!-- ──► Remplacez le nom et la description ◄── -->
+        <div class="f-logo-main">Balabala</div>
+        <div class="f-logo-sub">Afro Fest</div>
+        <p>Plateforme culturelle née à Kinshasa pour valoriser la créativité urbaine et transformer la rue en opportunités.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#" onclick="showPage('home');    return false;">Accueil</a></li>
+          <li><a href="#" onclick="showPage('contact'); return false;">Contact</a></li>
+          <li><a href="#" onclick="showPage('about');   return false;">À propos</a></li>
+          <!-- ──► Liens supplémentaires (optionnel) ◄── -->
+          <li><a href="#">Mentions légales</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Suivez-nous</h4>
+        <div class="social-icons">
+          <!-- ──► Remplacez href="#" par vos vraies URLs ◄── -->
+          <a href="https://www.tiktok.com/@afrofestbalabala?_r=1&_t=ZS-94jwzWNM9Sc" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://www.instagram.com/afrofestbalala?igsh=Mw8zYvSZ314bDAzdA==" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <!-- ──► Remplacez l'année et le nom ◄── -->
+      <p>© 2025 Afro Fest Balabala — Tous droits réservés.</p>
+      <div class="footer-bottom-links">
+        <a href="#">Mentions légales</a>
+        <a href="#">Confidentialité</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Votre script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
